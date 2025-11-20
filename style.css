@@ -1,0 +1,107 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 22px;
+    background-color: rgb(255, 235, 194);
+  
+}
+.menu_content{
+    
+    display: flex;
+    background-color: red;
+    padding: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    text-decoration: none;
+    border-radius: 4px;
+    border: 1.5px solid black;
+}
+.menu_content a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+   transition: all 0.3s;
+}
+.menu_content a:hover {
+    font-size: 26px;
+    text-decoration: underline;
+    color: rgb(255, 213, 0);
+   
+}
+.menu_content a.active {
+    font-size: 26px;
+    text-decoration: underline;
+    color: rgb(255, 213, 0);
+}
+
+
+
+.fotterContent{
+    background-color: brown;
+    padding: 27px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    gap: 40px;
+}
+.keszitok{
+    text-align: right;
+}
+.forrasok {
+    text-align: left;
+    
+}
+
+
+.container{
+    margin-top: 33px;
+    display:flex;
+    flex-direction: row;
+    gap:24px;
+    
+    
+    justify-content: center;
+   
+  }
+  .card{
+        flex:1;
+        background:#fff;
+    
+        border-radius:4px;
+        box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+        font-size:20px;
+
+        max-width: 30%;
+        text-align: center;
+        padding: 10px;
+       
+        overflow-wrap: break-word;
+  }
+  .container2{
+    margin: 33px auto;
+    display: flex;
+    justify-content: center;
+}
+.card2{
+
+    background:#fff;
+    border-radius: 5px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+    padding: 50px;
+    width: 750px;
+    overflow-wrap: break-word;
+
+}
+.raoul-main{
+    text-align: left;
+   
+    background-color: #fff;
+    width: 50%;
+    padding: 20px;
+    border-radius: 5px;
+     box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+     margin: 20px ;
+}
+ 
